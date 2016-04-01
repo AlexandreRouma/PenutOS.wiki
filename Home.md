@@ -1,0 +1,29 @@
+# Welcom to the wiki !!!
+
+PenutOS is a 32bit (consol based) operating system that I developpe for fun. I decided
+to upload it so other people could play around with it since i tried the keep the code as simple as possible !
+
+I've created a bunch of usefull scripts to help you build the OS:
+
+* install_requierments.sh: Installs GCC, NASM and QEMU
+* Shell_Here.sh: Starts a terminal in the current directory ! (so you dont have to CD to i* t !)
+* run_in_qemu.sh: Run the compiled OS in qemu
+
+
+## How to compile
+
+Double click on Shell_Here.sh and type: `make`
+
+
+
+## How to run in QEMU
+
+Well, you just have to double click on run_in_qemu.sh  ...
+
+
+
+## How to run on real hardware
+
+!!! I WILL NOT BE RESPONSIBLE FOR DAMAGE ON ANY OF YOUR COMPUTERS !!!
+
+!!! DO IT A YOUR OWN RISK (even if it's cool ^^) !!!
