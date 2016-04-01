@@ -29,3 +29,9 @@ Well, you just have to double click on run_in_qemu.sh  ...
 !!! DO IT A YOUR OWN RISK (even if it's cool ^^) !!!
 
 (TO DO)
+
+
+## Usefull links
+
+* [File descriptions](https://github.com/AlexandreRouma/PenutOS/wiki/Description-of-files)
+* [OSDev, a very usefull website for OS Developpement](http://wiki.osdev.org/Main_Page)
