@@ -6,7 +6,7 @@ to upload it so other people could play around with it since i tried the keep th
 I've created a bunch of usefull scripts to help you build the OS:
 
 * install_requierments.sh: Installs GCC, NASM and QEMU
-* Shell_Here.sh: Starts a terminal in the current directory ! (so you dont have to CD to i* t !)
+* Shell_Here.sh: Starts a terminal in the current directory ! (so you dont have to CD to it !)
 * run_in_qemu.sh: Run the compiled OS in qemu
 
 
