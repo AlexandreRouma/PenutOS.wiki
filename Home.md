@@ -20,7 +20,7 @@ Double click on Shell_Here.sh and type: `make`
 
 Well, you just have to double click on run_in_qemu.sh  ...
 
-or type: `qemu [location of PenutOS.img]`
+or launch Shell_Here.sh and type `qemu PenutOS.img`
 
 
 
