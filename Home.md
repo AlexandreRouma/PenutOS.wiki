@@ -30,7 +30,11 @@ or type: `qemu [location of PenutOS.img]`
 
 !!! DO IT A YOUR OWN RISK (even if it's cool ^^) !!!
 
-(TO DO)
+Well, it's realy easy ! here are all steps:
+
+* 1) Format the drive you want to boot the OS from.
+* 2) Launch Shell_Here.sh
+* 3) type `sudo dd if=PenutOS.img  of=/dev/[Your Device]`
 
 
 ## Usefull links
