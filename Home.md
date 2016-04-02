@@ -20,6 +20,8 @@ Double click on Shell_Here.sh and type: `make`
 
 Well, you just have to double click on run_in_qemu.sh  ...
 
+or type: `qemu [location of PenutOS.img]`
+
 
 
 ## How to run on real hardware
