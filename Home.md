@@ -37,6 +37,17 @@ Well, it's realy easy ! here are all steps:
 * 3) type `sudo dd if=PenutOS.img  of=/dev/[Your Device]`
 
 
+## TODO
+
+* Add file management for FAT
+* Add a Soundcard drive (for now, it uses the PC speaker)
+* (MAYBE: Make a graphic driver for VESA)
+* Add networking
+* Add the possibility to run standard ELF executables
+* Add the possibility to run OEX (my format) executables
+
+
+
 ## Usefull links
 
 * [File descriptions](https://github.com/AlexandreRouma/PenutOS/wiki/Description-of-files)
